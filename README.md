@@ -1,17 +1,69 @@
-# Hi, I'm Ahmed! 👋 
-### Senior Fullstack Engineer | Backend Architect
+# Ахмед Себиев
+Senior Fullstack Developer (Backend Focused)
 
-- 🛠 **Focusing on:** Highload systems, Node.js performance, and DB optimization.
-- 🚀 **Biggest win:** Scaled a 10TB+ PostgreSQL database using partitioning.
-- 🏗 **Tech Stack:** NestJS, TypeScript, Kubernetes, PostgreSQL, RabbitMQ.
+**Общая информация**
+* Опыт: 8 лет
+* Локация: Удаленно / Релокация
+* Возраст: 27 лет
+* Зарплатные ожидания: от 300 000 руб / $3 500
+
+**Контакты**
+* Telegram: @SebievTL
+* Email: Ahmed1155@mail.ru
+* GitHub: https://github.com/SebievTL
 
 ---
 
-### 📊 My Tech Stats
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SebievTL&layout=compact&theme=vision-glow)
+### Краткое резюме
+Senior Fullstack-разработчик с глубокой экспертизой в Backend-архитектуре (Node.js/TypeScript). Специализируюсь на проектировании высоконагруженных систем, обработке больших данных (10TB+) и создании отказоустойчивых распределенных микросервисов. Имею опыт работы как в крупных российских системных интеграторах и ИТ-холдингах (Т1, Ланит, Эвотор), так и в международных проектах (Inuits).
 
-### 🔭 I am currently working on:
-- Microservices architecture in T1 Group.
-- Improving distributed systems reliability.
+### Технический стек
+* **Backend:** Node.js (NestJS, Fastify), TypeScript, Go (базово), PHP (Laravel)
+* **Database & Storage:** PostgreSQL (Deep optimization), MongoDB, Redis (Sentinel/Cluster), Clickhouse
+* **Message Brokers:** RabbitMQ (Advanced), Apache Kafka, BullMQ
+* **DevOps & Infrastructure:** Docker, Kubernetes (K8s), Helm, Terraform, GitLab CI/CD, Nginx
+* **Frontend:** React (Next.js), Vue 3 (Nuxt 3), Redux Toolkit, TanStack Query
+* **Observability:** Prometheus, Grafana, ELK Stack, Sentry, OpenTelemetry
+* **New Era Skills:** LLM Integration (LangChain), Vector DBs (Pinecone), Bun runtime, gRPC
 
-**Contact me:** [Telegram](https://t.me/SebievTL) | [Email](mailto:Ahmed1155@mail.ru)
+### Ключевые достижения
+* **Масштабирование БД (10TB+):** Проектирование и реализация миграции таблицы транзакций на партиционирование по месяцам (shadow tables) с минимальным downtime. Время выполнения исторических отчетов сокращено с часов до нескольких секунд.
+* **Отказоустойчивый Messaging:** Развертывание кластера RabbitMQ с паттерном Transactional Outbox. Настройка гарантированной доставки с использованием Dead Letter Exchange и механизмов экспоненциального backoff.
+* **Performance Tuning:** Снижение p99 latency API с 820мс до 310мс за счет глубокой оптимизации планов выполнения PostgreSQL и переноса CPU-intensive задач в Worker Threads (Piscina).
+
+### Опыт работы
+
+**Сентябрь 2024 — Настоящее время | Группа компаний Т1**
+*Должность: Senior Fullstack Developer*
+* Проект: Высоконагруженная система управления данными для государственного сектора.
+* Результат: Перевод монолитной архитектуры на микросервисы (NestJS). Внедрение Kubernetes preStop-хуков для обеспечения нулевого времени простоя при деплое (устранение ошибок 502).
+
+**Ноябрь 2022 — Июнь 2024 | ООО "Эвотор"**
+*Должность: Lead/Senior Frontend/Fullstack Developer*
+* Проект: Финтех-решения и системы управления ресурсами.
+* Результат: Реализация распределенного Rate Limiting на базе Redis (алгоритм leaky bucket) для защиты системы от атак мощностью 12k+ rps.
+
+**Январь 2022 — Ноябрь 2022 | ЛАНИТ**
+*Должность: Fullstack Developer*
+* Проект: Внутренняя ERP-система для управления ресурсами.
+* Результат: Профилирование Node.js приложений (Clinic.js), устранение блокировок Event Loop, перенос тяжелых вычислений в отдельные потоки, что увеличило пропускную способность сервиса в 2.5 раза.
+
+**2020 — 2022 | Inuits (Брюссель, Бельгия — Удаленно)**
+*Должность: Fullstack Developer*
+* Проект: Платформа для управления логистикой (WMS/TMS).
+* Результат: Проектирование системы синхронизации данных в реальном времени между складскими терминалами с использованием WebSocket и RabbitMQ.
+
+**2019 — 2020 | Газпром автоматизация / Подрядные организации**
+*Должность: Сетевой программист*
+* Задачи: Автоматизация технологических процессов, разработка ПО для сбора и обработки данных с использованием сложных алгоритмов.
+
+### Фриланс и проектная деятельность
+**2018 — Настоящее время | Независимый консультант**
+* Спроектировал архитектуру MVP для системы мониторинга криптоактивов (Next.js, FastAPI).
+* Провел аудит и оптимизацию производительности legacy-систем на PHP/Laravel для крупных ритейл-сетей.
+
+### Образование и сертификация
+* **Высшее (Специалитет):** Программист-разработчик.
+* **Высшее:** Инфокоммуникационные технологии и системы связи.
+* **Сертификация:** Red Hat Certified System Administrator (RHCSA).
+* **Сертификация:** Check Point Security Administrator (CCSA).
